@@ -1,0 +1,22 @@
+[project]
+name = "visualize-embeddings"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.0.5",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=1.0.0",
+    "matplotlib>=3.10.7",
+    "pandas>=2.3.3",
+    "plotly>=6.4.0",
+    "plotly-express>=0.4.1",
+    "scikit-learn>=1.7.2",
+]
+
+# workaround: scikit-learn is installed via pip
+#   pip install scikit-learn
+# workaround: plotly_express is installed via pip
+#   pip install plotly
+#   pip install plotly_express
